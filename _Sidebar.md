@@ -6,4 +6,4 @@
     - [AntBlazor.Docs.ServerApp](https://github.com/ElderJames/ant-design-blazor/wiki/AntBlazor.Docs.ServerApp---%E6%96%87%E6%A1%A3-Blazor-Server-%E6%89%98%E7%AE%A1%E9%A1%B9%E7%9B%AE)
 - [常见问题与解决方案](https://github.com/ElderJames/ant-design-blazor/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 - [Commit 规范](https://github.com/ElderJames/ant-design-blazor/wiki/Commit-%E8%A7%84%E8%8C%83)
-- [Pull Request 规范]()
+- [Pull Request 规范](https://github.com/ElderJames/ant-design-blazor/wiki/Pull-Request-%E8%A7%84%E8%8C%83)
