@@ -33,24 +33,33 @@
     - 继承上面创建的基类：`@inherits AntButtonBase`
     - 编写一个html元素，并绑定属性 `class="@ClassMapper.Class" style="@Style" @attributes="Attributes" Id="@Id"`
 
-一个 Button 组件的基础部分如下：
-```
-// AntBlazor.razor
+    一个 Button 组件的基础部分如下：
+    ```
+    // AntBlazor.razor
 
-@namespace AntBlazor
-@inherits AntButtonBase
-    <button class="@ClassMapper.Class" style="@Style" @attributes="Attributes" Id="@Id" @onclick="OnClick"></button>
-...
-```
-```
-// AntButtonBase.cs
-namespace AntBlazor
-{
-   public class AntButtonBase : AntDomComponentBase
-   {
-   }
-...
-```
+    @namespace AntBlazor
+    @inherits AntButtonBase
+        <button class="@ClassMapper.Class" style="@Style" @attributes="Attributes" Id="@Id" @onclick="OnClick"></button>
+    ...
+    ```
+    ```
+    // AntButtonBase.cs
+    namespace AntBlazor
+    {
+       public class AntButtonBase : AntDomComponentBase
+       {
+       }
+    ...
+    ```
+
+3. 属性命名规范
+
+    由于 Blazor 组件是通过Html元素的属性（attribute）来绑定组件属性的，为了使用者方便，组件中所有标记了 `[Parameter]` 的属性一般都用 camelCase 命名法，只有 `RenderFragment` 类型的属性，因为是子组件，使用时是嵌套在组件内层的，所以与组件命名一致，使用 PascalCase 命名法，而没标记 `[Parameter]` 的属性还是要按照C#原来的 PascalCase 命名法，而字段用下划线 `_` 开头的 camelCase 命名法。
+    例如：
+    ```
+    [Parameter] public string type { get; set; }
+    [Inject] private NavigationManager NavigationManger { get; set; }
+    ```
 
 其他开发时会遇到的问题和注意事项，请看另一篇文档。
 
