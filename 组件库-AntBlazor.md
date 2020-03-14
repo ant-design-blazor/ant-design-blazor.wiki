@@ -1,11 +1,11 @@
-### 样式同步与修改
+## 样式同步与修改
 组件库在 `components` 文件夹下，子目录为组件目录，另外 `components/core` 是底层库，`components/style` 是 Ant Design 的公共样式。
 
-#### 样式同步
+### 样式同步
 
 `components/{组件名}/style` 目录中的 `index.less` 文件是组件样式，与 `components/style` 都是由定时任务从 ant-design 仓库同步最新版本，所以这里的文件不能修改。
 
-#### 样式修改
+### 样式修改
 
 如果需要增加组件样式，可在 `components/{组件名}/style`目录中添加 `patch.less` 文件，在里面写增加的组件样式，并在 `entry.less` 组件中引入：
 ```
@@ -15,7 +15,7 @@
 
 **每次修改样式需要重新生成项目，生成项目时会调用 gulp。**
 
-### JS 互操作脚本的编写
+## JS 互操作脚本的编写
 
 本项目中，JS 互操作脚本是用 TS 编写，主要互操作脚本写在 `components/core/JsInterop/interop.ts` 中。由于互操作脚本不会很多，所以暂时先写在一个文件或这个目录下。
 
@@ -23,3 +23,7 @@
 
 **同样每次修改完要重新生成项目才生效。**
 
+## 调试
+
+1. 在文档项目 AntBlazor.Docs 的 Pages 目录新建一个组件同名页面，在里面写测试用的demo，需要与Ant Design官网的demo一致。
+2. 运行 AntBlazor.Docs.ServerApp 项目，就可以单点调试了。
