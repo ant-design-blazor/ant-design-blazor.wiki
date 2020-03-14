@@ -1,3 +1,3 @@
 - [Home](https://github.com/ElderJames/ant-design-blazor/wiki)
 - [项目结构与组成](https://github.com/ElderJames/ant-design-blazor/wiki/%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%BB%84%E6%88%90)
-    - [AntBlazor](https://github.com/ElderJames/ant-design-blazor/wiki/%E7%BB%84%E4%BB%B6%E5%BA%93-AntBlazor)
+    - [AntBlazor - 组件库](https://github.com/ElderJames/ant-design-blazor/wiki/%E7%BB%84%E4%BB%B6%E5%BA%93-AntBlazor)
