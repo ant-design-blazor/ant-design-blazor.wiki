@@ -23,6 +23,37 @@
 
 **同样每次修改完要重新生成项目才生效。**
 
+## 开发组件
+
+1. 创建一个组件基类，以 `Ant{组件名}Base.cs`来命名，如 `AntButtonBase.cs`。
+    - 命名空间只需要 `AntBlazor`
+    - 继承 `AntDomComponentBase`
+2. 创建一个组件文件，以 `Ant{组件名}.razor` 来命名，如 `AntButton.razor`。
+    - 设置命名空间：`@namespace AntBlazor`
+    - 继承上面创建的基类：`@inherits AntButtonBase`
+    - 编写一个html元素，并绑定属性 `class="@ClassMapper.Class" style="@Style" @attributes="Attributes" Id="@Id"`
+
+一个 Button 组件的基础部分如下：
+```
+// AntBlazor.razor
+
+@namespace AntBlazor
+@inherits AntButtonBase
+    <button class="@ClassMapper.Class" style="@Style" @attributes="Attributes" Id="@Id" @onclick="OnClick"></button>
+...
+```
+```
+// AntButtonBase.cs
+namespace AntBlazor
+{
+   public class AntButtonBase : AntDomComponentBase
+   {
+   }
+...
+```
+
+其他开发时会遇到的问题和注意事项，请看另一篇文档。
+
 ## 调试
 
 1. 在文档项目 AntBlazor.Docs 的 Pages 目录新建一个组件同名页面，在里面写测试用的demo，需要与Ant Design官网的demo一致。
