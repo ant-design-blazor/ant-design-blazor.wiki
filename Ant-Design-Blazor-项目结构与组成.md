@@ -11,8 +11,15 @@
 
 #### 样式修改
 
-如果需要增加组件样式，可在 `components/{组件名}/style`目录中添加 `patch.less` 文件，在里面写增加的组件，并在 `entry.less` 组件中引入：
+如果需要增加组件样式，可在 `components/{组件名}/style`目录中添加 `patch.less` 文件，在里面写增加的组件样式，并在 `entry.less` 组件中引入：
 ```
 @import './patch.less';
 ```
-`entry.less` 用于构建组件原样式和增加新样式时所用，最终在 `components/components.less` 文件导入所有的组件，并在 `components/ant-design-blazor.less` 文件导入了基础样式和所有组件样式，被 gulp 构建成 `wwwroot/css/ant-design-blazor.css` 。
+`entry.less` 用于组合件原样式和新增样式时所用，最终在 `components/components.less` 文件导入所有组件的 `entry.less`，并在 `components/ant-design-blazor.less` 文件导入了基础样式和所有组件样式，被 gulp 构建成 `wwwroot/css/ant-design-blazor.css` 。每次修改样式需要重新生成项目，生成项目时会调用 gulp。
+
+### JS 互操作脚本的编写
+
+本项目中，JS 互操作脚本是用 TS 编写，主要互操作脚本写在 `components/core/JsInterop/interop.ts` 中。由于互操作脚本不会很多，所以暂时先写在一个文件或这个目录下。
+
+这个 TS 文件被导入到 `components/main.ts` 中，`main.ts``会被 gulp 构建成 `wwwroot/js/ant-design-blazor.js`。同样每次修改完要重新生成项目才生效。
+
