@@ -2,7 +2,7 @@
 - [项目结构与组成](https://github.com/ElderJames/ant-design-blazor/wiki/%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84%E4%B8%8E%E7%BB%84%E6%88%90)
     - [AntBlazor](https://github.com/ElderJames/ant-design-blazor/wiki/%E7%BB%84%E4%BB%B6%E5%BA%93-AntBlazor)
     - [AntBlazor.Docs](https://github.com/ElderJames/ant-design-blazor/wiki/AntBlazor.Docs---%E6%96%87%E6%A1%A3%E7%BB%84%E4%BB%B6)
-    - [AntBlazor.Docs.ClientApp](https://github.com/ElderJames/ant-design-blazor/wiki/AntBlazor.Docs---%E6%96%87%E6%A1%A3%E7%BB%84%E4%BB%B6)
+    - [AntBlazor.Docs.ClientApp](https://github.com/ElderJames/ant-design-blazor/wiki/AntBlazor.Docs.ClientApp---%E6%96%87%E6%A1%A3-WebAssembly-%E6%89%98%E7%AE%A1%E9%A1%B9%E7%9B%AE)
     - [AntBlazor.Docs.ServerApp](https://github.com/ElderJames/ant-design-blazor/wiki/AntBlazor.Docs---%E6%96%87%E6%A1%A3%E7%BB%84%E4%BB%B6)
 - [常见问题与解决方案]()
 - [Commit 规范]()
