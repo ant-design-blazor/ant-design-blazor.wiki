@@ -5,5 +5,6 @@
     - [AntBlazor.Docs.ClientApp](https://github.com/ElderJames/ant-design-blazor/wiki/AntBlazor.Docs.ClientApp---%E6%96%87%E6%A1%A3-WebAssembly-%E6%89%98%E7%AE%A1%E9%A1%B9%E7%9B%AE)
     - [AntBlazor.Docs.ServerApp](https://github.com/ElderJames/ant-design-blazor/wiki/AntBlazor.Docs.ServerApp---%E6%96%87%E6%A1%A3-Blazor-Server-%E6%89%98%E7%AE%A1%E9%A1%B9%E7%9B%AE)
 - [常见问题与解决方案](https://github.com/ElderJames/ant-design-blazor/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+    - [如何准备开发环境？](https://github.com/ElderJames/ant-design-blazor/wiki/%E5%A6%82%E4%BD%95%E5%87%86%E5%A4%87%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%EF%BC%9F)
 - [Commit 规范](https://github.com/ElderJames/ant-design-blazor/wiki/Commit-%E8%A7%84%E8%8C%83)
 - [Pull Request 规范](https://github.com/ElderJames/ant-design-blazor/wiki/Pull-Request-%E8%A7%84%E8%8C%83)
