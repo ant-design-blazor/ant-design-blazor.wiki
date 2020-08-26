@@ -14,6 +14,8 @@
 
 # 欢迎任何形式的贡献！
 
+![](https://starchart.cc/ant-design-blazor/ant-design-blazor.svg)
+
 ant design 开源项目相关文章：
 
 [《Ant Design 开源项目经验分享，你想知道的都在这儿了》](https://developer.aliyun.com/article/754203)
